@@ -1,0 +1,21 @@
+body{background-color: #1a1a2e; color:white; margin: 0; padding: 50px; font-family: Arial;}
+h1{color: #00ff88; font-size: 50px;}
+p{font-size: 18px; color: #aaaaaa;}
+nav{background-color: #16213e; padding: 15px; margin: -50px -50px -50px;}
+nav a {color: #00ff88; text-decoration: none; margin-right: 20px; font-size: 16px;}
+.hero{text-align: center; padding: 80px 0;}
+.hero a{background-color: #00ff88; color: #1a1a2e; padding: 12px 30px; text-decoration: none; border-radius: 25px; font-weight: bold;}
+.skills {padding: 50px 0;}
+.skills h2 {text-align: center;margin-bottom: 30px;color: #00ff88;}
+.skills-grid {display: grid; grid-template-columns: repeat(3,1fr); gap: 20px;}
+.card {background-color: #16213e; color: #00ff88; text-align: center; padding: 20px; border-radius: 10px; font-weight: bold; border: 1px solid #00ff88;}
+.about {text-align: center; padding: 50px 0; border-top: 1px solid #16213e;}
+.about h2 {color: #00ff88; margin-bottom: 20px;}
+.contact {text-align: center; padding: 50px 0; border-top: 1px solid #16213e;}
+.contact h2 {color: #00ff88; margin-bottom: 20px;}
+@media (max-width: 600px) {
+    .skills-grid {grid-template-columns: 1fr;}
+    h1 {font-size: 32px; }
+    body {padding: 20px; }
+    nav {margin: -20px -20px 30px -20px; }
+}
